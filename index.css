@@ -1,0 +1,101 @@
+   * {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.mainDiv {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.first {
+    flex: 2;
+    width: 100%;
+    gap: 10px;
+    display: flex;
+}
+
+.first-a {
+    height: 100%;
+    background-color: blue;
+    flex: 6
+}
+
+.first-b {
+    height: 100%;
+    background-color: blue;
+    flex: 6
+}
+
+.second {
+    flex: 5;
+    background-color: yellow;
+}
+
+.third {
+    display: flex;
+    flex-direction: row;
+    flex: 5;
+    width: 100%;
+    gap: 15px;
+}
+
+.third-a {
+    flex: 4;
+    background-color: green;
+}
+
+.third-b {
+    flex: 4;
+    background-color: green;
+}
+
+.third-c {
+    flex: 4;
+    background-color: green;
+}
+
+.fourth {
+    display: flex;
+    flex-direction: row;
+    flex: 5;
+    width: 100%;
+    gap: 15px;
+}
+
+.fourth-a {
+    flex: 4;
+    background-color: red;
+}
+
+.fourth-b {
+    flex: 4;
+    background-color: red;
+}
+
+.fourth-c {
+    flex: 4;
+    background-color: red;
+}
+.fourth-d {
+    flex: 4;
+    background-color: red;
+}
+@media screen and (max-width:1024px ){
+    .first{
+        flex-direction: column;
+    }
+    .third{
+        flex-direction:column ;
+    }
+    .fourth{
+        flex-direction: column;
+    }
+}
